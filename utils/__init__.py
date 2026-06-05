@@ -1,0 +1,36 @@
+# utils/__init__.py
+from utils.helpers import (
+    format_duration,
+    format_file_size,
+    format_number,
+    detect_platform,
+    clean_filename,
+    get_file_extension,
+    is_valid_url,
+    time_ago,
+    truncate_text,
+    escape_html,
+    generate_referral_link,
+    get_platform_emoji,
+    get_platform_name,
+    split_list,
+    get_premium_until,
+)
+
+__all__ = [
+    "format_duration",
+    "format_file_size",
+    "format_number",
+    "detect_platform",
+    "clean_filename",
+    "get_file_extension",
+    "is_valid_url",
+    "time_ago",
+    "truncate_text",
+    "escape_html",
+    "generate_referral_link",
+    "get_platform_emoji",
+    "get_platform_name",
+    "split_list",
+    "get_premium_until",
+]
